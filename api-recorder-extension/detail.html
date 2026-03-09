@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>接口录制详情</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>接口录制详情</h1>
+    <div id="tabInfo"></div>
+  </header>
+
+  <section class="actions">
+    <button id="refreshBtn">刷新</button>
+    <button id="exportBtn">导出报告 JSON</button>
+  </section>
+
+  <section>
+    <h2>统计信息</h2>
+    <div id="summary"></div>
+  </section>
+
+  <section>
+    <h2>结构摘要（响应 JSON）</h2>
+    <pre id="schemaView"></pre>
+  </section>
+
+  <section>
+    <h2>最近调用</h2>
+    <div id="calls"></div>
+  </section>
+
+  <script src="detail.js"></script>
+</body>
+</html>

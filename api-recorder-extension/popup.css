@@ -1,0 +1,99 @@
+body {
+  width: 520px;
+  max-height: 720px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 12px;
+  color: #1f2937;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+h2 {
+  margin: 14px 0 8px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+button {
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f3f4f6;
+}
+
+#summary {
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+#recordState {
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+#schemaView {
+  margin: 0;
+  max-height: 220px;
+  overflow: auto;
+  background: #111827;
+  color: #d1fae5;
+  font-size: 11px;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+#calls {
+  max-height: 220px;
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.call {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 8px;
+  font-size: 12px;
+}
+
+.call:last-child {
+  border-bottom: none;
+}
+
+.ok {
+  color: #065f46;
+}
+
+.err {
+  color: #991b1b;
+}

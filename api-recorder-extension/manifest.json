@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "接口录制器",
+  "version": "0.1.1",
+  "description": "录制网页接口调用，采集请求参数、响应结果和数据结构摘要。",
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "接口录制器",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
